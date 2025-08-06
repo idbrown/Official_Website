@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dom Rej Enterprises | Confectionery Excellence</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+      body { font-family: 'Poppins', sans-serif; }
+    </style>
+  </head>
+  <body class="bg-slate-50 text-gray-800">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md fixed w-full z-10">
+      <div class="container mx-auto flex items-center justify-between py-4 px-6">
+        <h1 class="text-2xl font-bold text-pink-600">Dom Rej Enterprises</h1>
+        <ul class="hidden md:flex space-x-8 text-sm font-medium">
+          <li><a href="#about" class="hover:text-pink-600 transition">About</a></li>
+          <li><a href="#products" class="hover:text-pink-600 transition">Products</a></li>
+          <li><a href="#testimonials" class="hover:text-pink-600 transition">Testimonials</a></li>
+          <li><a href="#contact" class="hover:text-pink-600 transition">Contact</a></li>
+        </ul>
+        <button class="md:hidden" id="menuBtn">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" class="w-6 h-6">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+      <!-- Mobile Menu -->
+      <div class="md:hidden hidden" id="mobileMenu">
+        <ul class="flex flex-col items-center py-4 space-y-4">
+          <li><a href="#about" class="hover:text-pink-600 transition">About</a></li>
+          <li><a href="#products" class="hover:text-pink-600 transition">Products</a></li>
+          <li><a href="#testimonials" class="hover:text-pink-600 transition">Testimonials</a></li>
+          <li><a href="#contact" class="hover:text-pink-600 transition">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="bg-cover bg-center h-screen" style="background-image: url('https://images.unsplash.com/photo-1499028344343-cd173ffc68a9?auto=format&fit=crop&w=1350&q=80');">
+      <div class="bg-black/50 h-full flex items-center justify-center">
+        <div class="text-center px-6 md:px-0">
+          <h2 class="text-4xl md:text-6xl font-extrabold text-white drop-shadow-lg">Sweet Moments, Crafted Daily</h2>
+          <p class="mt-4 text-lg md:text-2xl text-gray-200 max-w-xl mx-auto">From oven‑fresh pastries to decadent cakes, Dom Rej Enterprises delights taste buds across Nigeria.</p>
+          <a href="#products" class="inline-block mt-8 px-8 py-3 bg-pink-600 text-white rounded-full shadow-lg hover:bg-pink-500 transition">Explore Treats</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+      <div class="container mx-auto px-6 md:px-12 text-center">
+        <h3 class="text-3xl font-bold text-pink-600 mb-4">Who We Are</h3>
+        <p class="text-gray-700 max-w-3xl mx-auto leading-relaxed">Established in Abuja, Nigeria, Dom Rej Enterprises is a family‑owned confectionery brand committed to quality, creativity, and unforgettable flavors. We blend traditional recipes with modern techniques to craft pastries, cakes, and snacks that bring smiles to every celebration.</p>
+      </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="py-20 bg-slate-50">
+      <div class="container mx-auto px-6 md:px-12">
+        <h3 class="text-3xl font-bold text-center text-pink-600 mb-12">Popular Treats</h3>
+        <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+          <!-- Product Card -->
+          <div class="bg-white rounded-2xl shadow-lg overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1608198093002-f550ce710b29?auto=format&fit=crop&w=800&q=80" alt="Red Velvet Cupcakes" class="w-full h-48 object-cover">
+            <div class="p-6">
+              <h4 class="text-xl font-semibold mb-2">Red Velvet Cupcakes</h4>
+              <p class="text-gray-600 text-sm">Moist, velvety cupcakes topped with silky cream‑cheese frosting.</p>
+            </div>
+          </div>
+          <!-- Product Card -->
+          <div class="bg-white rounded-2xl shadow-lg overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?auto=format&fit=crop&w=800&q=80" alt="Chocolate Drip Cake" class="w-full h-48 object-cover">
+            <div class="p-6">
+              <h4 class="text-xl font-semibold mb-2">Chocolate Drip Cake</h4>
+              <p class="text-gray-600 text-sm">Rich chocolate layers drenched in glossy ganache with sprinkle finish.</p>
+            </div>
+          </div>
+          <!-- Product Card -->
+          <div class="bg-white rounded-2xl shadow-lg overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=800&q=80" alt="Assorted Doughnuts" class="w-full h-48 object-cover">
+            <div class="p-6">
+              <h4 class="text-xl font-semibold mb-2">Assorted Doughnuts</h4>
+              <p class="text-gray-600 text-sm">Fluffy rings glazed, filled, and dusted for irresistible snacking.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-20 bg-white">
+      <div class="container mx-auto px-6 md:px-12">
+        <h3 class="text-3xl font-bold text-center text-pink-600 mb-12">What Our Customers Say</h3>
+        <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+          <!-- Testimonial Card -->
+          <div class="bg-slate-50 p-6 rounded-2xl shadow">
+            <p class="text-gray-700 italic mb-4">“Dom Rej made my wedding cake, and it was both stunning and delicious. Guests are still talking about it!”</p>
+            <span class="font-semibold">— Aisha O.</span>
+          </div>
+          <!-- Testimonial Card -->
+          <div class="bg-slate-50 p-6 rounded-2xl shadow">
+            <p class="text-gray-700 italic mb-4">“The chocolate drip cake is hands down the best cake I've ever tasted. Highly recommend!”</p>
+            <span class="font-semibold">— Emeka K.</span>
+          </div>
+          <!-- Testimonial Card -->
+          <div class="bg-slate-50 p-6 rounded-2xl shadow">
+            <p class="text-gray-700 italic mb-4">“Friendly service, amazing pastries. Dom Rej is our go‑to bakery for office treats.”</p>
+            <span class="font-semibold">— Olu F.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-pink-600 text-white">
+      <div class="container mx-auto px-6 md:px-12 text-center">
+        <h3 class="text-3xl font-bold mb-6">Get in Touch</h3>
+        <p class="max-w-xl mx-auto mb-10">Want to place an order or have a custom request? Drop us a message — we'd love to sweeten your day!</p>
+        <form class="max-w-2xl mx-auto grid gap-6 md:grid-cols-2">
+          <input type="text" placeholder="Your Name" class="p-4 rounded-xl text-gray-800" required />
+          <input type="email" placeholder="Your Email" class="p-4 rounded-xl text-gray-800" required />
+          <textarea placeholder="Your Message" rows="4" class="md:col-span-2 p-4 rounded-xl text-gray-800" required></textarea>
+          <button type="submit" class="md:col-span-2 py-3 rounded-xl bg-white text-pink-600 font-semibold hover:bg-gray-200 transition">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-6 text-center">
+      <p>&copy; <span id="year"></span> Dom Rej Enterprises. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+      // Mobile Menu Toggle
+      const menuBtn = document.getElementById('menuBtn');
+      const mobileMenu = document.getElementById('mobileMenu');
+      menuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+      // Dynamic Year
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
